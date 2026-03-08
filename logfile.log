@@ -1,0 +1,34 @@
+date: Sun Mar  8 18:59:58 UTC 2026
+
+hostname:
+Behelit
+
+System Uptime:
+ 18:59:58 up  4:15,  2 users,  load average: 0.00, 0.05, 0.02
+
+Memory usage:
+               total        used        free      shared  buff/cache   available
+Mem:           7.0Gi       1.3Gi       5.3Gi       4.9Mi       655Mi       5.7Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+Disk usage:
+Filesystem                                Size  Used Avail Use% Mounted on
+none                                      3.6G     0  3.6G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none                                      3.6G  4.0K  3.6G   1% /mnt/wsl
+drivers                                   202G  198G  3.9G  99% /usr/lib/wsl/drivers
+/dev/sdd                                 1007G  6.7G  949G   1% /
+none                                      3.6G   84K  3.6G   1% /mnt/wslg
+
+
+CPU Load:
+top - 18:59:58 up  4:15,  2 users,  load average: 0.00, 0.05, 0.02
+
+Top 5 memory consuming process:
+  PID  PPID CMD                         %MEM %CPU
+  282     1 /usr/local/bin/gitlab-runne  1.0  0.3
+  418     1 /usr/bin/dockerd -H fd:// -  0.9  0.1
+  326     1 /usr/bin/containerd          0.6  0.1
+  288     1 /usr/lib/snapd/snapd         0.5  0.1
+   65     1 /usr/lib/systemd/systemd-jo  0.3  0.0
+
+**********REPORT SAVED SUCCESSFULLY*******
